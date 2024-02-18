@@ -26,7 +26,7 @@ Python syntax is straightforward and easy to understand, making it an ideal lang
 Control flow statements allow you to control the flow of execution in your Python programs. These include:
 
 **Conditional Statements:** Conditional statements, such as if, elif, and else, allow you to execute different blocks of code based on certain conditions.
-## Loops: Loops, including for and while loops, enable you to execute a block of code repeatedly. They are useful for iterating over sequences, such as lists or dictionaries.
+**Loops:** Loops, including for and while loops, enable you to execute a block of code repeatedly. They are useful for iterating over sequences, such as lists or dictionaries.
 
 ## Functions and Modules
 
