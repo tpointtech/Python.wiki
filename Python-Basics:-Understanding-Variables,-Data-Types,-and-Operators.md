@@ -2,6 +2,8 @@
 
 Python is one of the most popular programming languages today, known for its simplicity and versatility. Whether you are a beginner or looking to sharpen your coding skills, understanding variables, data types, and operators is essential. In this guide, we will cover the basics of these [fundamental concepts in Python](https://www.tpointtech.com/python-tutorial).
 
+![Python Basics: Understanding Variables, Data Types, and Operators](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMPhPRuvvdbB3CwwwtsA8VCGuuSUu8j864fg&s)
+
 ### **1. Variables in Python**
 A variable is a container for storing data values. Unlike other programming languages, Python does not require explicit declaration of variables; you can directly assign a value to a variable.
 
